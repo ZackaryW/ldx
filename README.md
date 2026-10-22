@@ -1,3 +1,5 @@
+> I have strong feelings to this project. This is one of those projects that grew with me across the ages. But with the era of ai, cli based wrappers are obsolete in use. I don't miss it, but it's time to set it in peace
+
 # LDPX - LDPlayer Automation Toolkit
 
 A powerful Python abstraction layer and CLI tool for controlling LDPlayer Android emulator instances. Manage multiple emulators programmatically with comprehensive batch operation support.
